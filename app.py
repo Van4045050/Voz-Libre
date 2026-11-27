@@ -1,4 +1,3 @@
-
 import streamlit as st  # type: ignore[import-not-found]
 from html import escape
 
@@ -265,56 +264,90 @@ TOPICS = [
         "icon": "🌦️",
         "color": "pink",
         "description": "Explora cómo las emociones forman parte de nuestras experiencias y cómo podemos reconocerlas.",
-        "content": "Las emociones son respuestas complejas que incluyen experiencias subjetivas, cambios fisiológicos y expresiones. No son buenas o malas por sí mismas. Reconocerlas puede ayudarnos a comprender lo que vivimos."
+        "content": "Las emociones son respuestas complejas que incluyen experiencias subjetivas, cambios fisiológicos y expresiones. No son buenas o malas por sí mismas. Reconocerlas puede ayudarnos a comprender lo que vivimos.",
+        "sources": [
+            ("American Psychological Association (APA) — Emotions", "https://www.apa.org/topics/emotions"),
+            ("APA Dictionary — Emotion", "https://dictionary.apa.org/emotion")
+        ]
     },
     {
         "name": "Autoconocimiento",
         "icon": "🪞",
         "color": "lav",
         "description": "Descubre tus valores, intereses, fortalezas y formas de interpretar el mundo.",
-        "content": "El autoconocimiento consiste en explorar nuestros pensamientos, emociones, valores, necesidades y comportamientos. Es un proceso continuo que cambia con las experiencias."
+        "content": "El autoconocimiento consiste en explorar nuestros pensamientos, emociones, valores, necesidades y comportamientos. Es un proceso continuo que cambia con las experiencias.",
+        "sources": [
+            ("APA Dictionary — Self-awareness", "https://dictionary.apa.org/self-awareness"),
+            ("Stanford University — Fostering Self-Reflection", "https://teachingcommons.stanford.edu/teaching-guides/fostering-student-reflection"),
+            ("Annual Reviews — Developing Self-Awareness", "https://www.annualreviews.org/content/journals/10.1146/annurev-orgpsych-031413-091316")
+        ]
     },
     {
         "name": "Relaciones",
         "icon": "🫶",
         "color": "peach",
         "description": "Aprende sobre vínculos, comunicación, respeto y límites.",
-        "content": "Las relaciones involucran comunicación, confianza, acuerdos, respeto y diferentes formas de conexión. Comprender estos elementos ayuda a explorar los vínculos humanos."
+        "content": "Las relaciones involucran comunicación, confianza, acuerdos, respeto y diferentes formas de conexión. Comprender estos elementos ayuda a explorar los vínculos humanos.",
+        "sources": [
+            ("Love is Respect — ¿Qué significa exactamente decir que una relación es sana?", "https://www.loveisrespect.org/es/healthy-relationships/"),
+            ("Love is Respect — Relaciones sanas", "https://www.loveisrespect.org/es/everyone/healthy-relationships/"),
+            ("Love is Respect — Cómo establecer límites", "https://www.loveisrespect.org/es/healthy-relationships/boundaries/")
+        ]
     },
     {
         "name": "Estrés",
         "icon": "🌱",
         "color": "sage",
         "description": "Comprende las respuestas al estrés y los procesos de adaptación.",
-        "content": "El estrés es una respuesta ante demandas o situaciones percibidas como desafiantes. Su intensidad y experiencia dependen de diferentes factores personales y ambientales."
+        "content": "El estrés es una respuesta ante demandas o situaciones percibidas como desafiantes. Su intensidad y experiencia dependen de diferentes factores personales y ambientales.",
+        "sources": [
+            ("American Psychological Association — Stress", "https://www.apa.org/topics/stress"),
+            ("APA Dictionary — Stress", "https://dictionary.apa.org/stress")
+        ]
     },
     {
         "name": "Procesos cognitivos",
         "icon": "💭",
         "color": "blue",
         "description": "Explora memoria, percepción, atención, lenguaje y aprendizaje.",
-        "content": "Los procesos cognitivos permiten adquirir, procesar, almacenar y utilizar información. Incluyen atención, percepción, memoria, razonamiento, lenguaje y aprendizaje."
+        "content": "Los procesos cognitivos permiten adquirir, procesar, almacenar y utilizar información. Incluyen atención, percepción, memoria, razonamiento, lenguaje y aprendizaje.",
+        "sources": [
+            ("Indiana University — Cognitive Psychology", "https://psych.indiana.edu/research/cognitive-psychology.html"),
+            ("University of California — Cognitive Psychology Overview", "https://psychology.ucla.edu/")
+        ]
     },
     {
         "name": "Bienestar",
         "icon": "☀️",
         "color": "yellow",
         "description": "Descubre diferentes dimensiones del bienestar y los hábitos cotidianos.",
-        "content": "El bienestar involucra dimensiones físicas, psicológicas, sociales y ambientales. No existe una única fórmula para alcanzarlo y las necesidades pueden variar."
+        "content": "El bienestar involucra dimensiones físicas, psicológicas, sociales y ambientales. No existe una única fórmula para alcanzarlo y las necesidades pueden variar.",
+        "sources": [
+            ("Organización Mundial de la Salud — Health and Well-Being", "https://www.who.int/data/gho/data/major-themes/health-and-well-being"),
+            ("OMS — Promoting Well-being", "https://www.who.int/teams/mental-health-and-substance-use/promotion-mental-health")
+        ]
     },
     {
         "name": "Psicología social",
         "icon": "👥",
         "color": "mint",
         "description": "Descubre cómo los grupos, las personas y el entorno influyen en la conducta.",
-        "content": "La psicología social estudia cómo la presencia real, imaginada o simbólica de otras personas influye en nuestros pensamientos, emociones y comportamientos."
+        "content": "La psicología social estudia cómo la presencia real, imaginada o simbólica de otras personas influye en nuestros pensamientos, emociones y comportamientos.",
+        "sources": [
+            ("University of Florida — About Social Psychology", "https://psych.ufl.edu/"),
+            ("University of Surrey — What is Social Psychology?", "https://www.surrey.ac.uk/")
+        ]
     },
     {
         "name": "Motivación",
         "icon": "🧭",
         "color": "lav",
         "description": "Explora las metas, los intereses y los procesos que orientan nuestras acciones.",
-        "content": "La motivación comprende procesos que orientan, activan y sostienen conductas. Puede relacionarse con necesidades, expectativas, valores y circunstancias."
+        "content": "La motivación comprende procesos que orientan, activan y sostienen conductas. Puede relacionarse con necesidades, expectativas, valores y circunstancias.",
+        "sources": [
+            ("OpenStax — 10.1 Motivation", "https://openstax.org/books/psychology-2e/pages/10-1-motivation"),
+            ("Frontiers in Psychology — Self-Determination Theory", "https://www.frontiersin.org/journals/psychology")
+        ]
     }
 ]
 
@@ -330,6 +363,10 @@ ARTICLES = [
             "Reconocer una emoción es un primer paso para observar nuestra experiencia con mayor claridad.",
             "Una misma situación puede provocar emociones distintas en diferentes personas. El contexto, las experiencias previas y las interpretaciones influyen.",
             "Identificar lo que sentimos no significa actuar de inmediato. Podemos hacer una pausa, considerar nuestras opciones y buscar apoyo cuando lo necesitemos."
+        ],
+        "sources": [
+            ("Test de autoestima online - Escala de Rosenberg (Psicología y Mente)", "https://psicologiaymente.com/psicologia/test-de-autoestima-online-escala-de-rosenberg-resultado-orientativo"),
+            ("Ansiedad de alto funcionamiento (Psicología y Mente)", "https://psicologiaymente.com/psicologia/ansiedad-de-alto-funcionamiento")
         ]
     },
     {
@@ -341,6 +378,10 @@ ARTICLES = [
             "El autoconocimiento no significa tener respuestas definitivas sobre quiénes somos.",
             "Podemos explorarlo mediante preguntas, observación de experiencias, conversaciones y actividades creativas.",
             "Nuestros intereses, valores y necesidades pueden evolucionar. Revisarlos con amabilidad es parte del proceso."
+        ],
+        "sources": [
+            ("Todo bajo control, menos la calma (Psicología y Mente)", "https://psicologiaymente.com/coach/todo-bajo-control-menos-la-calma"),
+            ("Síntomas de ansiedad en mujeres (Psicología y Mente)", "https://psicologiaymente.com/psicologia/sintomas-ansiedad-en-mujeres")
         ]
     },
     {
@@ -352,6 +393,9 @@ ARTICLES = [
             "Los límites expresan qué necesitamos, qué podemos aceptar y cómo cuidamos nuestras relaciones.",
             "Una comunicación clara puede incluir describir una situación, expresar cómo nos afecta y plantear una petición concreta.",
             "Los límites no controlan las decisiones de otras personas; orientan nuestras propias decisiones y acuerdos."
+        ],
+        "sources": [
+            ("Terapia somática: cómo funciona, ejercicios y evidencia (Psicología y Mente)", "https://psicologiaymente.com/psicologia/terapia-somatica-como-funciona-ejercicios-y-evidencia")
         ]
     },
     {
@@ -363,6 +407,10 @@ ARTICLES = [
             "La psicología utiliza diferentes métodos para investigar procesos como percepción, aprendizaje, memoria, emoción, desarrollo y relaciones sociales.",
             "Existen diversas áreas y perspectivas; no se reduce a terapia o a interpretar la personalidad.",
             "La evidencia, el contexto y el pensamiento crítico son importantes al leer información psicológica."
+        ],
+        "sources": [
+            ("Nicotina y salud mental: efectos en ansiedad y estado de ánimo (Psicología y Mente)", "https://psicologiaymente.com/drogas/nicotina-y-salud-mental-efectos-en-ansiedad-y-estado-de-animo"),
+            ("¿Jugar Grand Theft Auto nos hace más violentos en la vida real? (Psicología y Mente)", "https://psicologiaymente.com/psicologia/jugar-grand-theft-auto-nos-hace-mas-violentos-en-vida-real")
         ]
     }
 ]
@@ -407,26 +455,29 @@ if "page" not in st.session_state:
     st.session_state.page = "Inicio"
 
 st.markdown(
-    '<div class="vl-logo">VozLibre 🌷</div>'
-    '<div class="vl-subtitle">Aprender · Explorar · Expresar</div>',
+    '<div class="vl-logo">VozLibre © 🌷</div>'
+    '<div class="vl-subtitle">Marco Legal · Aprender · Explorar · Expresar</div>',
     unsafe_allow_html=True
 )
 
-st.markdown('<div class="vl-nav">', unsafe_allow_html=True)
+# Navegación centrada horizontalmente hasta arriba
+nav_left, nav_center, nav_right = st.columns([1, 12, 1])
 
-navcols = st.columns(7, gap="small")
+with nav_center:
+    st.markdown('<div class="vl-nav">', unsafe_allow_html=True)
+    navcols = st.columns(7, gap="small")
 
-for col, label, icon in zip(navcols, PAGES, ICONS):
-    with col:
-        if st.button(
-            f"{icon} {label}",
-            key=f"nav_{label}",
-            use_container_width=True
-        ):
-            st.session_state.page = label
-            st.rerun()
+    for col, label, icon in zip(navcols, PAGES, ICONS):
+        with col:
+            if st.button(
+                f"{icon} {label}",
+                key=f"nav_{label}",
+                use_container_width=True
+            ):
+                st.session_state.page = label
+                st.rerun()
 
-st.markdown("</div>", unsafe_allow_html=True)
+    st.markdown("</div>", unsafe_allow_html=True)
 
 page = st.session_state.page
 
@@ -548,7 +599,7 @@ elif page == "Explora la psicología":
     st.markdown('<div class="vl-kicker">Conceptos · Curiosidad · Aprendizaje</div>', unsafe_allow_html=True)
     st.title("Explora la psicología 🧠")
 
-    st.write("Descubre temas psicológicos y explora sus conceptos, explicaciones y preguntas.")
+    st.write("Descubre temas psicológicos y explora sus conceptos, explicaciones y fuentes académicas.")
 
     search_topic = st.text_input(
         "Buscar tema",
@@ -579,16 +630,20 @@ elif page == "Explora la psicología":
                     unsafe_allow_html=True
                 )
 
-                with st.expander("Explorar tema"):
+                with st.expander("Explorar tema y fuentes"):
 
                     st.write(topic["content"])
 
                     st.markdown("**Para seguir explorando:**")
                     st.write("¿Qué te gustaría investigar, aprender o comprender mejor?")
 
-                    st.caption("Contenido introductorio. Consulta fuentes académicas e institucionales para ampliar.")
+                    if "sources" in topic and topic["sources"]:
+                        st.markdown("**Fuentes de referencia:**")
+                        for title, url in topic["sources"]:
+                            st.markdown(f"- [{title}]({url})")
 
-# ==========================================================
+                    st.caption("Contenido introductorio. Consulta fuentes académicas e institucionales para ampliar.")
+                    # ==========================================================
 # 3. ARTÍCULOS
 # ==========================================================
 
@@ -597,7 +652,7 @@ elif page == "Artículos":
     st.markdown('<div class="vl-kicker">Lecturas · Ideas · Perspectivas</div>', unsafe_allow_html=True)
     st.title("Artículos 📖")
 
-    st.write("Lecturas introductorias para explorar temas psicológicos y cotidianos.")
+    st.write("Lecturas introductorias para explorar temas psicológicos y cotidianos con respaldo académico.")
 
     categories = ["Todos"] + sorted(set(a["category"] for a in ARTICLES))
 
@@ -627,6 +682,12 @@ elif page == "Artículos":
             for paragraph in featured["paragraphs"]:
                 st.write(paragraph)
 
+            if "sources" in featured and featured["sources"]:
+                st.markdown("---")
+                st.markdown("**Fuentes y lecturas relacionadas:**")
+                for title, url in featured["sources"]:
+                    st.markdown(f"- [{title}]({url})")
+
             st.caption("Texto introductorio de VozLibre. Añade referencias verificadas antes de publicar.")
 
         remaining = filtered_articles[1:]
@@ -653,6 +714,12 @@ elif page == "Artículos":
 
                         for paragraph in article["paragraphs"]:
                             st.write(paragraph)
+
+                        if "sources" in article and article["sources"]:
+                            st.markdown("---")
+                            st.markdown("**Fuentes y lecturas relacionadas:**")
+                            for title, url in article["sources"]:
+                                st.markdown(f"- [{title}]({url})")
 
                         st.caption("Texto introductorio de VozLibre. Añade referencias verificadas antes de publicar.")
 
@@ -938,53 +1005,10 @@ with st.expander("🔎 Buscar dentro de VozLibre"):
                 "words": article["title"] + article["intro"] + article["category"] + " ".join(article["paragraphs"])
             })
 
-        for resource in RESOURCES:
-
-            corpus.append({
-                "title": resource[0],
-                "desc": resource[1],
-                "page": "Recursos de apoyo",
-                "words": resource[0] + resource[1]
-            })
-
-        for activity in ACTIVITIES:
-
-            corpus.append({
-                "title": activity[0],
-                "desc": activity[1],
-                "page": "Actividades",
-                "words": activity[0] + activity[1]
-            })
-
-        results = [
-            item for item in corpus
-            if search.lower() in item["words"].lower()
-        ]
+        results = [item for item in corpus if search.lower() in item["words"].lower()]
 
         if results:
-
-            st.markdown(f"### Resultados: {len(results)}")
-
-            for index, item in enumerate(results):
-
-                st.markdown(f"**{item['title']}** · *{item['page']}*")
-
-                st.write(item["desc"])
-
-                if st.button("Ir a la sección", key=f"result_{index}"):
-
-                    st.session_state.page = item["page"]
-                    st.rerun()
-
+            for r in results:
+                st.markdown(f"**{r['title']}** *(Sección: {r['page']})* — {r['desc']}")
         else:
-
-            st.info("No encontramos coincidencias. Prueba con otro término.")
-
-# ------------------------- FOOTER ---------------------------
-
-st.markdown("""
-<div class="vl-footer">
-🌷 VozLibre · Un espacio para aprender, explorar y expresarte<br>
-Contenido educativo; no sustituye atención psicológica profesional.
-</div>
-""", unsafe_allow_html=True)
+            st.info("No se encontraron coincidencias para tu búsqueda.")
